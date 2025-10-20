@@ -32,7 +32,7 @@ const Login = () => {
         {user ? (
           <button
             onClick={handleSignOut}
-            className="btn bg-blue-600 text-xl text-white"
+            className="btn bg-blue-500 text-xl text-white "
           >
             Sign out
           </button>
